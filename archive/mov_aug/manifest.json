@@ -1,0 +1,2284 @@
+{
+  "videos": [
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_001.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -7.599827916437329,
+        "scale": 0.9640046909390592,
+        "translate_x": -0.024911033566605952,
+        "translate_y": 0.02128240927476112,
+        "contrast": 1.077747774466081,
+        "brightness": 25.099492333110106,
+        "gamma": 0.8512979797465897,
+        "noise": 2.5315309181116223,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 0.9368458734489369
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_002.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 3.4563138067584553,
+        "scale": 1.0322119957744378,
+        "translate_x": -0.007243216113450711,
+        "translate_y": -0.004571185834453172,
+        "contrast": 0.9024039116214916,
+        "brightness": 23.635220530747773,
+        "gamma": 1.0931706521667162,
+        "noise": 0.9579558982613408,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 0.9522465488346269
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_003.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -6.364635575682421,
+        "scale": 0.980788368101974,
+        "translate_x": -0.012691855756383444,
+        "translate_y": -0.0140439849768926,
+        "contrast": 0.8963891815776858,
+        "brightness": -29.21917165292178,
+        "gamma": 0.9853929566818632,
+        "noise": 0.7489569771192561,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 1.023530564131039
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_004.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 3.2731493794387756,
+        "scale": 0.927331901384906,
+        "translate_x": -0.024489155191360783,
+        "translate_y": -0.018955083275810355,
+        "contrast": 0.8151084698463962,
+        "brightness": -17.10138327289407,
+        "gamma": 0.8563605145875024,
+        "noise": 1.6678416186605527,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 1,
+        "speed": 0.9762470514503895
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_005.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 3.2291250153368214,
+        "scale": 1.0293676264858669,
+        "translate_x": -0.03857377413793065,
+        "translate_y": 0.01214804593773542,
+        "contrast": 1.0150215458930716,
+        "brightness": -16.332100790308722,
+        "gamma": 0.9864136762664016,
+        "noise": 1.6196869607056679,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 1.0991414992493505
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_006.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 5.148841504108933,
+        "scale": 1.0488073281233943,
+        "translate_x": -0.008895169167990394,
+        "translate_y": -0.03904302553096075,
+        "contrast": 1.1817798946416398,
+        "brightness": 4.299523294624144,
+        "gamma": 1.0784491374588314,
+        "noise": 1.2757592643248437,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 1.1100176200105425
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_007.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -3.7619173360311606,
+        "scale": 0.9594604012310374,
+        "translate_x": 0.005523132074683572,
+        "translate_y": -0.021353255232935825,
+        "contrast": 1.037217835698358,
+        "brightness": 25.460664550558526,
+        "gamma": 0.9637841818505429,
+        "noise": 1.3159245549437,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 0.9036364471651864
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_008.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -5.554538890427823,
+        "scale": 0.9455971202755921,
+        "translate_x": 0.016243309214669432,
+        "translate_y": 0.008676812765877645,
+        "contrast": 0.9492976171367801,
+        "brightness": 6.136859415112198,
+        "gamma": 0.9884979596024838,
+        "noise": 1.508484719890879,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 1.0572446959469093
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_009.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -6.215165222465977,
+        "scale": 0.9895624401070569,
+        "translate_x": -0.004164866430371422,
+        "translate_y": 0.040843433476897215,
+        "contrast": 1.1653752937664055,
+        "brightness": -15.143100751930191,
+        "gamma": 1.0002110006981073,
+        "noise": 1.0719112831807882,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 1.0988340305248414
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_010.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -2.0173783585416327,
+        "scale": 0.9458478457205046,
+        "translate_x": 0.04081497728881525,
+        "translate_y": 0.03801906725564472,
+        "contrast": 1.184137137534109,
+        "brightness": 6.3324534054546575,
+        "gamma": 0.9958980548904212,
+        "noise": 0.6712063519253704,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 2,
+        "speed": 0.9422576006878953
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_011.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -6.62954476691394,
+        "scale": 0.9977584741306582,
+        "translate_x": -0.03877087333784547,
+        "translate_y": 0.02345419487315084,
+        "contrast": 1.1169671488950745,
+        "brightness": -23.78294627201518,
+        "gamma": 0.9911016561155432,
+        "noise": 3.2988215609696634,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 1.1307343555619382
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_012.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -1.6161232000411339,
+        "scale": 1.0274699135421255,
+        "translate_x": -0.011392154772363557,
+        "translate_y": 0.03596526761786509,
+        "contrast": 0.978653902212097,
+        "brightness": -16.134040725375492,
+        "gamma": 0.8430493226774841,
+        "noise": 0.12620556004235328,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 0.8818696181361243
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_013.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -6.92159475023508,
+        "scale": 0.925026073288483,
+        "translate_x": -0.015261435982755117,
+        "translate_y": 0.0012740507827730188,
+        "contrast": 0.9025299961444007,
+        "brightness": -0.9334720543685933,
+        "gamma": 1.0141242153021115,
+        "noise": 4.340115395285825,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 1,
+        "speed": 1.084001050315596
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_014.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -6.4907872561298845,
+        "scale": 1.0254372399223461,
+        "translate_x": -0.013113219006940159,
+        "translate_y": -0.008000795155523578,
+        "contrast": 1.1600881692826255,
+        "brightness": -28.533044017141087,
+        "gamma": 1.0552439757756849,
+        "noise": 3.877078507769906,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.0693355329947074
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_015.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -4.934558845733536,
+        "scale": 1.0058057206256552,
+        "translate_x": -0.03238359326147029,
+        "translate_y": -0.028486076779149005,
+        "contrast": 0.9835563500964256,
+        "brightness": 23.967101060517116,
+        "gamma": 0.8471385598147441,
+        "noise": 4.848133468390215,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 1.0495576724396156
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_016.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 6.821871728130041,
+        "scale": 1.055791317506289,
+        "translate_x": -0.03003200004564774,
+        "translate_y": -0.001292298709435341,
+        "contrast": 0.8740488116476399,
+        "brightness": -6.333421276835033,
+        "gamma": 0.8411087439899844,
+        "noise": 2.2738387138614966,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.1208946991254265
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_017.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -1.2318802241573934,
+        "scale": 1.0731708225375478,
+        "translate_x": 0.044588042054344246,
+        "translate_y": 0.005019149106505638,
+        "contrast": 1.0960996411303834,
+        "brightness": -22.093003182459896,
+        "gamma": 0.926814817178043,
+        "noise": 5.812256189814953,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 0.8948629709559456
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_018.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -7.089926724341048,
+        "scale": 1.001252559518947,
+        "translate_x": 0.03162082908097093,
+        "translate_y": -0.038833080056658684,
+        "contrast": 0.8099027798853332,
+        "brightness": 23.15642892608828,
+        "gamma": 0.9653591984745798,
+        "noise": 5.649576763374537,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 0,
+        "speed": 1.0410391926863467
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_019.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 6.955300123782836,
+        "scale": 0.9526814719077659,
+        "translate_x": 0.019457262071047338,
+        "translate_y": -0.023518264264573856,
+        "contrast": 0.9541457725881519,
+        "brightness": 10.988174269438161,
+        "gamma": 0.9279989487275544,
+        "noise": 1.8970631776311242,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 0.9991542358808323
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_020.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 0.6021504656260372,
+        "scale": 1.0009415510478026,
+        "translate_x": -0.033078908667017945,
+        "translate_y": -0.013589204853193641,
+        "contrast": 0.8102681781864085,
+        "brightness": -16.365797343479592,
+        "gamma": 0.9225954608379964,
+        "noise": 2.629107438046259,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 1.0536444329652717
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_021.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 7.0228800628336625,
+        "scale": 0.9414865783029389,
+        "translate_x": -0.034611419662280804,
+        "translate_y": -0.03536676200615241,
+        "contrast": 1.023418401989319,
+        "brightness": -14.569714411851756,
+        "gamma": 1.0377387377308804,
+        "noise": 4.305673122832788,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 1.0114063551054766
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_022.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -6.523224516596265,
+        "scale": 0.9877721236101963,
+        "translate_x": -0.02009877984249735,
+        "translate_y": -0.04468088798209959,
+        "contrast": 1.1192924581286359,
+        "brightness": 8.775256147288296,
+        "gamma": 0.9143038944763653,
+        "noise": 4.447385450087585,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 0.9090872089532271
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_023.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 5.353520318176267,
+        "scale": 1.013201530638367,
+        "translate_x": -0.03167155929892656,
+        "translate_y": -0.03352990326460751,
+        "contrast": 0.9156336739692588,
+        "brightness": 25.53481527952576,
+        "gamma": 1.106604029759695,
+        "noise": 5.164215492005416,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 1,
+        "speed": 1.0573373389607499
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_024.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 4.481859869943083,
+        "scale": 1.0614615522321615,
+        "translate_x": -0.008426034915109487,
+        "translate_y": 0.010859535913564151,
+        "contrast": 0.8480034688661701,
+        "brightness": 27.512385004395163,
+        "gamma": 1.131258050639187,
+        "noise": 5.857236197585777,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 0.8864444540935291
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_025.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 4.835762222994223,
+        "scale": 1.0582502445400448,
+        "translate_x": 0.027967438491695,
+        "translate_y": -0.020987486136497518,
+        "contrast": 1.1264447840196072,
+        "brightness": -25.081879910210745,
+        "gamma": 1.1339800418461923,
+        "noise": 5.15155950802669,
+        "blur_kernel": 3,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 1.0923125174552015
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_026.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -3.116946122582391,
+        "scale": 1.0472552798644579,
+        "translate_x": -0.024516406133300667,
+        "translate_y": -0.04287020087686936,
+        "contrast": 0.8649771068641918,
+        "brightness": -10.991235123346783,
+        "gamma": 1.131167059130903,
+        "noise": 5.801334624290167,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 2,
+        "speed": 1.0467852520379832
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_027.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 7.027794245195452,
+        "scale": 0.9384546802962285,
+        "translate_x": 0.04233605499200052,
+        "translate_y": -0.02892889654447827,
+        "contrast": 1.2035150989350845,
+        "brightness": -15.010152798530008,
+        "gamma": 0.859024916997296,
+        "noise": 2.6073825513878663,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 1.0376143018595971
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_028.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 6.392075726579193,
+        "scale": 0.9504126039203674,
+        "translate_x": -0.0410052119658092,
+        "translate_y": -0.005754823609052495,
+        "contrast": 1.0087649533692975,
+        "brightness": 19.61669566080665,
+        "gamma": 1.0672685728892295,
+        "noise": 5.64157872238532,
+        "blur_kernel": 3,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 0.9921373239024965
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_029.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 2.6141996202487086,
+        "scale": 0.9399400505062989,
+        "translate_x": 0.03600421515873822,
+        "translate_y": 0.0006410253631742233,
+        "contrast": 1.073432877806521,
+        "brightness": -11.124294089126408,
+        "gamma": 1.0709950291099837,
+        "noise": 3.326474866000762,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 1.0528816528953207
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_030.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 1.8482386552220884,
+        "scale": 0.9681519799304905,
+        "translate_x": 0.004314349182212837,
+        "translate_y": -0.04496346542724412,
+        "contrast": 0.906242035422328,
+        "brightness": -4.487158400650586,
+        "gamma": 1.0287945212304455,
+        "noise": 3.9282337422184295,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 0.99496154781925
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_031.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 4.699766385696032,
+        "scale": 1.0735731205892858,
+        "translate_x": 0.021236530134619958,
+        "translate_y": 0.014296567049857961,
+        "contrast": 0.9048660181969321,
+        "brightness": 10.486645523519918,
+        "gamma": 1.0429338899304552,
+        "noise": 0.560323200453376,
+        "blur_kernel": 3,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 0.938406573159295
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_032.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -7.6091937963707785,
+        "scale": 0.9591748070525361,
+        "translate_x": -0.002237729020307541,
+        "translate_y": 0.03147639251622587,
+        "contrast": 0.8120444208412104,
+        "brightness": -5.475775296145962,
+        "gamma": 1.046715537065577,
+        "noise": 1.1666114204382558,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 0.9839097443478998
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_033.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 6.282557219381864,
+        "scale": 1.0576704904676035,
+        "translate_x": 0.03469186849588793,
+        "translate_y": 0.025057836609059247,
+        "contrast": 0.8762901001974206,
+        "brightness": 19.463030795081153,
+        "gamma": 1.0705282395069657,
+        "noise": 2.787299307445513,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 0,
+        "speed": 0.9986800746222448
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_034.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 7.200633735090495,
+        "scale": 1.06262814812967,
+        "translate_x": 0.010138709048558653,
+        "translate_y": 0.019734656514837037,
+        "contrast": 1.0021023925227368,
+        "brightness": 21.156426862170562,
+        "gamma": 1.0172339022198982,
+        "noise": 5.383248619399573,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 0.947389802600905
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_035.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 4.253018948754647,
+        "scale": 1.0034079700524772,
+        "translate_x": 0.011407359328360317,
+        "translate_y": -0.020286229777421554,
+        "contrast": 0.8140926757004838,
+        "brightness": -13.71339834475824,
+        "gamma": 0.9178174385495864,
+        "noise": 1.9182574105125738,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 1,
+        "speed": 0.9192159710834025
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_036.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 3.3027062671128355,
+        "scale": 0.9302766161142205,
+        "translate_x": -0.008316056730007196,
+        "translate_y": 0.0038350026453523797,
+        "contrast": 0.9629406630053886,
+        "brightness": -18.762599071077744,
+        "gamma": 0.9712516663984332,
+        "noise": 5.429030870041061,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.0040147304649127
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_037.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 4.055602000950174,
+        "scale": 1.0565516720910568,
+        "translate_x": 0.04080873046230957,
+        "translate_y": -0.007288084563316033,
+        "contrast": 1.1089068943503424,
+        "brightness": 2.9524678229657013,
+        "gamma": 1.037170932018847,
+        "noise": 1.3232321659429134,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 0.9933173537721255
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_038.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": -2.621927300825881,
+        "scale": 1.028662701604536,
+        "translate_x": -0.008611499777612663,
+        "translate_y": -0.030145974191684206,
+        "contrast": 0.9856516656622165,
+        "brightness": -23.831820974005716,
+        "gamma": 1.0440125059506633,
+        "noise": 0.16179871143082614,
+        "blur_kernel": 3,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 0.90182634016212
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_039.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 5.869621689522081,
+        "scale": 0.9490766442421492,
+        "translate_x": -0.021585931747262574,
+        "translate_y": -0.015538259975243916,
+        "contrast": 0.9800677030072522,
+        "brightness": -10.399964923272279,
+        "gamma": 1.1366703949606822,
+        "noise": 1.669539693832836,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.0970768378771514
+      }
+    },
+    {
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_040.mp4",
+      "label": "Meu nome \u00e9",
+      "source": "archive/mov/meu nome e.mov",
+      "params": {
+        "angle": 3.984388177325611,
+        "scale": 0.9283336973189209,
+        "translate_x": 0.040672772314372885,
+        "translate_y": -0.02482000508522266,
+        "contrast": 0.8101920829992185,
+        "brightness": 29.266278577687572,
+        "gamma": 0.8344929295146759,
+        "noise": 0.1861799932842727,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 1.0981995000339955
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_001.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -5.9804644020127,
+        "scale": 1.0271134151391859,
+        "translate_x": 0.0057572623737017214,
+        "translate_y": -0.025383191318414672,
+        "contrast": 1.0877645873483064,
+        "brightness": 17.08147829479941,
+        "gamma": 0.8804040916124087,
+        "noise": 3.64348496334559,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 1,
+        "speed": 1.1308274009888626
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_002.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 6.862194694513946,
+        "scale": 1.0121274765459862,
+        "translate_x": 0.03672235359427001,
+        "translate_y": -0.011222373651721337,
+        "contrast": 1.1942470633581763,
+        "brightness": -19.30689426613022,
+        "gamma": 1.0331552300499467,
+        "noise": 4.98342980268191,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 0,
+        "speed": 1.0612701806489007
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_003.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 4.739635465603392,
+        "scale": 1.0105492088587706,
+        "translate_x": -0.041303778281447746,
+        "translate_y": 0.0029470720779450274,
+        "contrast": 1.0710693899024366,
+        "brightness": -27.586768862743007,
+        "gamma": 1.0531155714604499,
+        "noise": 0.07591290099511849,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 0.9074401063674397
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_004.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 3.316938299297231,
+        "scale": 0.9896779432012284,
+        "translate_x": 0.021041577361205266,
+        "translate_y": 0.04189263581142699,
+        "contrast": 0.8988362544104563,
+        "brightness": 19.72475000363238,
+        "gamma": 1.013742246321372,
+        "noise": 2.9009850232991767,
+        "blur_kernel": 3,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 0.9637991915750908
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_005.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -3.5371480129204773,
+        "scale": 0.9921283200310034,
+        "translate_x": 0.022542865364430564,
+        "translate_y": 0.006286468021048999,
+        "contrast": 1.0740029269960172,
+        "brightness": -10.470616326951983,
+        "gamma": 0.9979503413017319,
+        "noise": 1.9500850073325569,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 1,
+        "speed": 0.9722544912057848
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_006.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -3.5254641913986244,
+        "scale": 1.0153848012699886,
+        "translate_x": 0.034209661072970715,
+        "translate_y": 0.0050211925127625415,
+        "contrast": 1.007315990754571,
+        "brightness": -19.772388894265674,
+        "gamma": 0.9068881781341647,
+        "noise": 2.4385687480231155,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 1.0479347539326476
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_007.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 4.686925890117079,
+        "scale": 0.9348885360887476,
+        "translate_x": -0.025056323957472284,
+        "translate_y": 0.017260843976568165,
+        "contrast": 0.9147306532572389,
+        "brightness": 5.219557461271499,
+        "gamma": 0.9903737759534288,
+        "noise": 3.185531586874607,
+        "blur_kernel": 3,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 0.9714707371796837
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_008.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -3.0940321384187133,
+        "scale": 0.9568860866077613,
+        "translate_x": 0.01991558981934627,
+        "translate_y": -0.016600685039461213,
+        "contrast": 1.1068676680012057,
+        "brightness": 28.856163865179823,
+        "gamma": 1.0684588794905985,
+        "noise": 1.1492458380632684,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.0683921002841934
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_009.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 5.322053813233087,
+        "scale": 0.9673994341224231,
+        "translate_x": -0.012520703776555217,
+        "translate_y": -0.017795917009760798,
+        "contrast": 1.0915281337128537,
+        "brightness": -23.898690569729176,
+        "gamma": 0.8363856523539586,
+        "noise": 0.3271561214339267,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 1,
+        "speed": 1.0458461103275412
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_010.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 5.963515759976554,
+        "scale": 1.0118502751402132,
+        "translate_x": -0.002754274956254084,
+        "translate_y": -0.005357808167759076,
+        "contrast": 0.8611200149716359,
+        "brightness": -28.71189010025102,
+        "gamma": 1.158782894836517,
+        "noise": 2.866375123594126,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.0078541056756776
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_011.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -5.612838648421517,
+        "scale": 1.0100543355335303,
+        "translate_x": -0.01765480393419951,
+        "translate_y": 0.04445263104391982,
+        "contrast": 0.8321186873730431,
+        "brightness": 16.92438050087643,
+        "gamma": 1.0382743544474666,
+        "noise": 4.744444979060517,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 0.9971337608710761
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_012.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 5.762666653218881,
+        "scale": 1.0784050016746878,
+        "translate_x": -0.017515778011257564,
+        "translate_y": 0.010892458896493366,
+        "contrast": 1.0482376013878574,
+        "brightness": 15.36571555101088,
+        "gamma": 1.1611324721171359,
+        "noise": 1.246727434941308,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 1.0517113156699294
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_013.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -5.218983226777048,
+        "scale": 0.9320103790241869,
+        "translate_x": -0.04475918496574028,
+        "translate_y": -0.004454666584406783,
+        "contrast": 1.0412769258526078,
+        "brightness": -13.359405502014233,
+        "gamma": 0.9033314444401692,
+        "noise": 4.2417349792742,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 1.058720079218523
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_014.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -1.1977765423326137,
+        "scale": 1.0071299805936926,
+        "translate_x": 0.013287125106223263,
+        "translate_y": 0.03675703006913454,
+        "contrast": 1.143717710246026,
+        "brightness": -27.429770441227895,
+        "gamma": 0.8797322041194608,
+        "noise": 1.8456708756853952,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 0.9123319511254241
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_015.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 7.082819851904652,
+        "scale": 1.0000755483388681,
+        "translate_x": -0.0005584302589424148,
+        "translate_y": -0.03776023332906291,
+        "contrast": 0.7975387450407898,
+        "brightness": -4.350165493710556,
+        "gamma": 0.936035770008988,
+        "noise": 1.5022074144720234,
+        "blur_kernel": 3,
+        "trim_start": 0,
+        "trim_end": 1,
+        "speed": 1.1300968865701375
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_016.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 1.219951753643949,
+        "scale": 1.042097440667473,
+        "translate_x": -0.029232834485582462,
+        "translate_y": 0.001706745688884355,
+        "contrast": 0.9745809379448893,
+        "brightness": -14.197979363685064,
+        "gamma": 1.1789003709757229,
+        "noise": 2.6153099224620187,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 1.0022027026896914
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_017.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -2.863067904694855,
+        "scale": 0.9367359815332092,
+        "translate_x": -0.030525763260704802,
+        "translate_y": -0.007951941919098565,
+        "contrast": 0.9980063692243086,
+        "brightness": 10.405346367451443,
+        "gamma": 0.9641628117329163,
+        "noise": 4.562998632345941,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 0.902895546121705
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_018.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -6.145254377104674,
+        "scale": 1.0436076681663693,
+        "translate_x": 0.03284195256466911,
+        "translate_y": 0.029243448294183086,
+        "contrast": 0.7805064696771694,
+        "brightness": 23.63951899652175,
+        "gamma": 0.9863114841935718,
+        "noise": 0.32522451226037163,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 1.0426062729577024
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_019.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -3.7271001876330807,
+        "scale": 0.9409621166320715,
+        "translate_x": -0.0190773769510504,
+        "translate_y": 0.0342761955622025,
+        "contrast": 0.9932731906579991,
+        "brightness": -30.152355683733553,
+        "gamma": 1.0468080197214618,
+        "noise": 4.795882399646824,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 1.0232181418206943
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_020.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -4.4047894487074455,
+        "scale": 1.0546249090587256,
+        "translate_x": -0.03478849938861795,
+        "translate_y": 0.04023546681234205,
+        "contrast": 1.0649922630648538,
+        "brightness": -22.145848036587005,
+        "gamma": 1.1557551015762775,
+        "noise": 1.751169361570716,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 1.0970282258499404
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_021.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -0.6914164362829833,
+        "scale": 0.9431427149576974,
+        "translate_x": -0.02784506661468645,
+        "translate_y": 0.00894398388074099,
+        "contrast": 1.108368720016655,
+        "brightness": -23.263465946184667,
+        "gamma": 0.845131628658243,
+        "noise": 4.6360507960620305,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.122904582357455
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_022.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -3.4745762674747738,
+        "scale": 0.9677689359634828,
+        "translate_x": 0.0078243950172745,
+        "translate_y": 0.044901209990640484,
+        "contrast": 0.9954417525285084,
+        "brightness": -22.489893223501497,
+        "gamma": 1.0138890079733944,
+        "noise": 2.070743650158045,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 1.1225415864859678
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_023.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 1.148762271758418,
+        "scale": 0.9573699913692629,
+        "translate_x": 0.024799002758933292,
+        "translate_y": -0.041071743081242826,
+        "contrast": 1.1076702666886862,
+        "brightness": 13.134584385600164,
+        "gamma": 1.1121072049233556,
+        "noise": 2.316472514945894,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 1.1308543539764366
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_024.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 5.915205013795447,
+        "scale": 1.0598704598486894,
+        "translate_x": -0.00537244112063906,
+        "translate_y": 0.002335597812680529,
+        "contrast": 0.9810483527686666,
+        "brightness": 14.236404964521128,
+        "gamma": 0.9675923031086912,
+        "noise": 3.9286879585664027,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 0,
+        "speed": 1.0020675562560302
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_025.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 1.9721504083519683,
+        "scale": 0.9835973318217238,
+        "translate_x": -0.037771621147849585,
+        "translate_y": -0.01542909699148894,
+        "contrast": 1.0767172978677642,
+        "brightness": 2.1518279933974185,
+        "gamma": 1.1634902533441633,
+        "noise": 3.760795074047927,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 1.040539460016708
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_026.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 7.958814767299446,
+        "scale": 1.0394826186780683,
+        "translate_x": -0.005942567526918685,
+        "translate_y": -0.03614011862551218,
+        "contrast": 1.0588490446635481,
+        "brightness": 23.845070886853804,
+        "gamma": 0.9797242785982141,
+        "noise": 4.164006976759407,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 0.9643374133631386
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_027.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -2.2645865231941844,
+        "scale": 0.988909886056864,
+        "translate_x": -0.023022231103442845,
+        "translate_y": -0.007915342592198213,
+        "contrast": 1.0799921633952003,
+        "brightness": -20.47635928631609,
+        "gamma": 0.8830249678226456,
+        "noise": 3.6569507213312207,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 1,
+        "speed": 1.0093934856156672
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_028.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -0.6216013863200391,
+        "scale": 0.9606363743061668,
+        "translate_x": -0.022020596265676137,
+        "translate_y": -0.04415423116906161,
+        "contrast": 1.1340385538690643,
+        "brightness": 25.677403110328513,
+        "gamma": 1.0639399188516685,
+        "noise": 0.9478537324307217,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.1367894407568024
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_029.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 3.045016199362065,
+        "scale": 0.9930937300268459,
+        "translate_x": -0.017809049651551775,
+        "translate_y": 0.04494362089501612,
+        "contrast": 1.1554676018104817,
+        "brightness": -25.1741908849689,
+        "gamma": 0.9572911471567465,
+        "noise": 2.153754945463475,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 2,
+        "speed": 0.8857042954434869
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_030.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -7.870432547816156,
+        "scale": 1.0584107836315626,
+        "translate_x": 0.02504804541930701,
+        "translate_y": 0.04262425351451324,
+        "contrast": 1.1806714596362327,
+        "brightness": 15.691017864574086,
+        "gamma": 1.1198220038823479,
+        "noise": 5.417609510698653,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 2,
+        "speed": 0.9369411801213074
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_031.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 2.844231337973751,
+        "scale": 1.0353485402673135,
+        "translate_x": 0.01432633862850783,
+        "translate_y": 0.030450340526626485,
+        "contrast": 1.0564291656222353,
+        "brightness": 25.817837060669945,
+        "gamma": 1.052682619200588,
+        "noise": 1.8535973037158164,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 1.0306891893957846
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_032.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 6.554044997109228,
+        "scale": 0.9722750601142417,
+        "translate_x": -0.007604721592310029,
+        "translate_y": -0.02692846848149314,
+        "contrast": 1.1260656368534223,
+        "brightness": 24.093478189224996,
+        "gamma": 0.9517087110214445,
+        "noise": 3.010768573589041,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 1,
+        "speed": 0.9468122219864482
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_033.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 3.9449496114727207,
+        "scale": 0.9741944406083018,
+        "translate_x": -0.03463472632952165,
+        "translate_y": 0.04166039635819899,
+        "contrast": 0.8419330866025884,
+        "brightness": 29.85601340561613,
+        "gamma": 1.1296506148835759,
+        "noise": 4.345300272453109,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 0.9034787476478316
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_034.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -3.768662746361219,
+        "scale": 0.9397741978821588,
+        "translate_x": -0.011827290724556488,
+        "translate_y": 0.022411044318308468,
+        "contrast": 0.8953510196298841,
+        "brightness": -7.61436804656158,
+        "gamma": 1.0498777364083012,
+        "noise": 2.228841846064303,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 0.8865064089080854
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_035.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 2.3624380902310644,
+        "scale": 1.0216646275804704,
+        "translate_x": -0.0032159217309587693,
+        "translate_y": 0.018096944892384975,
+        "contrast": 1.06566535636522,
+        "brightness": -24.532740049468515,
+        "gamma": 0.8363248519648175,
+        "noise": 0.22327276934822993,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 0.9052699196416736
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_036.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -0.7416998897777187,
+        "scale": 1.0272777950160275,
+        "translate_x": 0.021882610937085434,
+        "translate_y": 0.04013766772014889,
+        "contrast": 0.964415771502478,
+        "brightness": 15.505216944980212,
+        "gamma": 0.8756282448675405,
+        "noise": 2.4893071646208416,
+        "blur_kernel": 3,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.0400695756533005
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_037.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 3.0444906199610173,
+        "scale": 0.9547631495516099,
+        "translate_x": -0.004977372619882493,
+        "translate_y": -0.023749862559210386,
+        "contrast": 0.9395818570533099,
+        "brightness": 30.779373972740295,
+        "gamma": 0.9522405850589849,
+        "noise": 5.410177274547928,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 0.983516307113537
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_038.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 7.184172612194201,
+        "scale": 1.0518705731090514,
+        "translate_x": -0.03674939185642312,
+        "translate_y": -0.025910476611901812,
+        "contrast": 1.0613768841530697,
+        "brightness": 30.149971972159122,
+        "gamma": 0.8382082638386342,
+        "noise": 2.0010549385950958,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 0.8978386397343325
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_039.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": 5.008847697936943,
+        "scale": 0.9572797886473651,
+        "translate_x": 0.024693172002433803,
+        "translate_y": 0.025977937884984856,
+        "contrast": 1.0422319194767449,
+        "brightness": -14.25440985755629,
+        "gamma": 1.174250127465186,
+        "noise": 5.925163826197034,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 1,
+        "speed": 0.9085808504512533
+      }
+    },
+    {
+      "path": "archive/mov_aug/oi/oi_aug_040.mp4",
+      "label": "Oi",
+      "source": "archive/mov/oi.mov",
+      "params": {
+        "angle": -7.762234764308658,
+        "scale": 1.0463975462775608,
+        "translate_x": -0.023586155451858326,
+        "translate_y": -0.01586056842341798,
+        "contrast": 0.856668328618718,
+        "brightness": -28.646462856884703,
+        "gamma": 1.0870185005034938,
+        "noise": 3.1565131595872025,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 0.9965515557101698
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_001.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -0.7679132814599647,
+        "scale": 0.9554479610269256,
+        "translate_x": 0.010359615265599288,
+        "translate_y": 0.020451869744736173,
+        "contrast": 1.1798507426788776,
+        "brightness": 10.169796715474703,
+        "gamma": 0.9285869184501119,
+        "noise": 3.8600441052329324,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 1.139632556323225
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_002.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 2.977559936995723,
+        "scale": 0.9984430166630761,
+        "translate_x": 0.036873074620370636,
+        "translate_y": -0.038385835581019455,
+        "contrast": 0.8155478100607485,
+        "brightness": 6.931035112540158,
+        "gamma": 0.8436456039952409,
+        "noise": 1.6500959973477192,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 1.13860321652384
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_003.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 0.08881719177088598,
+        "scale": 0.9888318921317798,
+        "translate_x": 0.026378648379148148,
+        "translate_y": -0.03470273348129283,
+        "contrast": 1.0680737013101824,
+        "brightness": 24.1731976361097,
+        "gamma": 1.0184806822203276,
+        "noise": 5.192953894213873,
+        "blur_kernel": 3,
+        "trim_start": 3,
+        "trim_end": 3,
+        "speed": 1.1109036657170082
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_004.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 5.238707596480715,
+        "scale": 0.9837968294811126,
+        "translate_x": 0.020665125687105393,
+        "translate_y": -0.01687064850025803,
+        "contrast": 0.9175103713024219,
+        "brightness": -15.68705302510213,
+        "gamma": 1.163293306342885,
+        "noise": 4.1209262128018604,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 0.9037184449751726
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_005.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -1.089975703172156,
+        "scale": 1.0391342350707007,
+        "translate_x": -0.011461782656168679,
+        "translate_y": -0.03328960917835409,
+        "contrast": 0.8063916303071725,
+        "brightness": 29.223975926202016,
+        "gamma": 1.022206017365102,
+        "noise": 4.020079588393775,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.1071379167809228
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_006.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 7.4943780049835915,
+        "scale": 1.0160656145959484,
+        "translate_x": -0.013351843287616592,
+        "translate_y": 0.007012666655086937,
+        "contrast": 0.8736050744956827,
+        "brightness": 10.031123391241735,
+        "gamma": 0.9007281528787235,
+        "noise": 0.6493102915635998,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 1.0782774643035808
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_007.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 5.52248258125373,
+        "scale": 1.0759274563401133,
+        "translate_x": 0.02865841735866026,
+        "translate_y": 0.010221595248191828,
+        "contrast": 1.0627876320851257,
+        "brightness": -30.319754786970663,
+        "gamma": 1.154470344758177,
+        "noise": 4.976764739757978,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 0.9269081787098221
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_008.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -2.3836252682082915,
+        "scale": 0.9490248893140111,
+        "translate_x": -0.03210736586921738,
+        "translate_y": 0.014161017135311593,
+        "contrast": 0.8106175853492681,
+        "brightness": 15.422019783578875,
+        "gamma": 1.1698517147528869,
+        "noise": 0.5505460983266719,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 0.9891564483787708
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_009.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -2.0791505203679375,
+        "scale": 1.035455354838828,
+        "translate_x": 0.024915205797006693,
+        "translate_y": 0.0060834200952957496,
+        "contrast": 0.8173810975899589,
+        "brightness": -28.633035108766606,
+        "gamma": 0.8766675629585751,
+        "noise": 3.7070290915561834,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 0.9952093733258848
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_010.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 1.7132161190562467,
+        "scale": 0.986269398061236,
+        "translate_x": -0.025598793119602784,
+        "translate_y": 0.0011111675220994294,
+        "contrast": 0.9318760564115792,
+        "brightness": -24.903054579140445,
+        "gamma": 1.0641584414560723,
+        "noise": 3.5588055023535823,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 0.9373347932306564
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_011.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -4.729230010340292,
+        "scale": 1.0712518539562632,
+        "translate_x": 0.02406145745777437,
+        "translate_y": 0.023774480618512284,
+        "contrast": 0.9073567377356726,
+        "brightness": -24.321002002844857,
+        "gamma": 0.9990587183007976,
+        "noise": 2.5839300681216177,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 1.0184714104455301
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_012.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -6.846792054525475,
+        "scale": 1.0578822979236142,
+        "translate_x": -0.04119279645934877,
+        "translate_y": -0.043313261707291884,
+        "contrast": 1.1853114711810615,
+        "brightness": 23.17504087117225,
+        "gamma": 1.0272732978652592,
+        "noise": 3.440398085315058,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 0.9099450768925875
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_013.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -5.250029110750896,
+        "scale": 1.0716182894922797,
+        "translate_x": -0.003591278829557218,
+        "translate_y": 0.01706490369721709,
+        "contrast": 0.9392151841430154,
+        "brightness": -4.0504461076334195,
+        "gamma": 0.8581107280224108,
+        "noise": 2.6140591616424,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 0.9828993411834266
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_014.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -4.454847057691978,
+        "scale": 1.0446588589765224,
+        "translate_x": -0.038125856027428094,
+        "translate_y": 0.011990220027136782,
+        "contrast": 1.0134661211399651,
+        "brightness": -19.590162798918378,
+        "gamma": 1.0994421625567607,
+        "noise": 2.106598409744163,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 0.9067291772222184
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_015.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -5.224015640926483,
+        "scale": 0.9444591662409488,
+        "translate_x": 0.023323714204101342,
+        "translate_y": -0.038218205377883084,
+        "contrast": 1.198568541855016,
+        "brightness": 8.188721415575515,
+        "gamma": 0.987023104664687,
+        "noise": 3.3824128997270977,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.104704187456168
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_016.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -0.9637949385301763,
+        "scale": 0.9950273733642198,
+        "translate_x": 0.011824660802288639,
+        "translate_y": 0.02666967112362853,
+        "contrast": 1.0402246930056491,
+        "brightness": -9.4756977523151,
+        "gamma": 0.8467086362223835,
+        "noise": 2.7704549186787246,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 0.9758717758673513
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_017.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 2.3146635132133984,
+        "scale": 1.076378965205304,
+        "translate_x": -0.036873314638802744,
+        "translate_y": 0.008467183676631025,
+        "contrast": 0.9491722896962846,
+        "brightness": 5.141082074316195,
+        "gamma": 1.1635233316202043,
+        "noise": 4.433526272887443,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.1163529887091528
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_018.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 1.680093345121028,
+        "scale": 1.0002187682996524,
+        "translate_x": 0.04119501229799265,
+        "translate_y": -0.004452920188641782,
+        "contrast": 1.136825396981953,
+        "brightness": 21.592139407843476,
+        "gamma": 1.1736588091936229,
+        "noise": 0.505974792147383,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 0,
+        "speed": 0.9444133681355539
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_019.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 0.38509685072279254,
+        "scale": 1.017568865011628,
+        "translate_x": -0.012249183628285844,
+        "translate_y": 0.03761431102052644,
+        "contrast": 0.950463286190171,
+        "brightness": 17.56574646871907,
+        "gamma": 1.0644031794014492,
+        "noise": 0.3141931052160376,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 0.9657195963306094
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_020.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -3.9680674405415477,
+        "scale": 1.0562506015975048,
+        "translate_x": 0.041796902578851894,
+        "translate_y": 0.009243073229455723,
+        "contrast": 0.8461642639836616,
+        "brightness": -26.783872803335427,
+        "gamma": 1.0589003581621812,
+        "noise": 5.500478730342721,
+        "blur_kernel": 0,
+        "trim_start": 2,
+        "trim_end": 3,
+        "speed": 0.9135274311506056
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_021.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 0.9427531214570166,
+        "scale": 1.0229589221378113,
+        "translate_x": -0.015437110117177438,
+        "translate_y": -0.033498561230968865,
+        "contrast": 1.0892455837483848,
+        "brightness": 28.614951962840394,
+        "gamma": 1.1789790806677132,
+        "noise": 5.474687912749946,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.01220700646993
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_022.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -3.0581428789779057,
+        "scale": 1.0721870901753816,
+        "translate_x": -0.014244088938160666,
+        "translate_y": 0.023954058690103752,
+        "contrast": 0.86448230281233,
+        "brightness": 31.998503750593827,
+        "gamma": 0.8757802622599857,
+        "noise": 1.7747526099277307,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 0,
+        "speed": 1.0521016017165685
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_023.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -5.5319558188620555,
+        "scale": 0.9489353547469915,
+        "translate_x": 0.017356107677510405,
+        "translate_y": 0.011226643195852141,
+        "contrast": 1.1771686323943529,
+        "brightness": 14.155711859547331,
+        "gamma": 0.8357292740636251,
+        "noise": 2.185796484784614,
+        "blur_kernel": 3,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 1.038754809752712
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_024.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 0.5441783951721781,
+        "scale": 0.9695148634500463,
+        "translate_x": 0.027776148398170775,
+        "translate_y": -0.0027885955470972543,
+        "contrast": 1.1474498927993113,
+        "brightness": -8.4581786735979,
+        "gamma": 1.1609668612878843,
+        "noise": 5.9066387611894635,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.0823122496849806
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_025.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 5.070259833299842,
+        "scale": 1.0482014758642477,
+        "translate_x": -0.03254413188569119,
+        "translate_y": -0.022499710956989362,
+        "contrast": 1.0621187759299566,
+        "brightness": 23.94348448334317,
+        "gamma": 1.0196346683527953,
+        "noise": 0.6155383904904561,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 0.9018075325966655
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_026.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -0.8108924740187877,
+        "scale": 1.0021364380685671,
+        "translate_x": 0.029794204677436723,
+        "translate_y": -0.03674577873068159,
+        "contrast": 1.18062217964006,
+        "brightness": 20.269008374752033,
+        "gamma": 1.1384667185384827,
+        "noise": 5.582831562757649,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 0.9830780310222644
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_027.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -1.82134211128648,
+        "scale": 0.9330568699537667,
+        "translate_x": -0.024791511725359566,
+        "translate_y": -0.01631836120952419,
+        "contrast": 0.8235965747329411,
+        "brightness": 13.741073441486684,
+        "gamma": 0.9407045281298236,
+        "noise": 0.8762958409309203,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 1.1185230046193153
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_028.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 4.141458476249715,
+        "scale": 0.9950576203448791,
+        "translate_x": 0.010381343144719349,
+        "translate_y": 0.03652717401929437,
+        "contrast": 0.788361709360827,
+        "brightness": -18.198096354025317,
+        "gamma": 0.8738270628271216,
+        "noise": 5.641355696047907,
+        "blur_kernel": 0,
+        "trim_start": 3,
+        "trim_end": 0,
+        "speed": 1.081804884485203
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_029.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -6.0504264774621195,
+        "scale": 0.9581503205535716,
+        "translate_x": 0.012505655895552928,
+        "translate_y": 0.011052951150687225,
+        "contrast": 0.8076351464448681,
+        "brightness": 21.548014118741456,
+        "gamma": 0.9999385200055394,
+        "noise": 3.2163227058843677,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 0.955730716821567
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_030.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -4.150972179095303,
+        "scale": 0.9866508152333664,
+        "translate_x": 0.01479341715678082,
+        "translate_y": -0.03729474405114644,
+        "contrast": 1.2088479760189776,
+        "brightness": -27.668523333833853,
+        "gamma": 1.0093814003159813,
+        "noise": 3.0439661794787196,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 1.1070661740171546
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_031.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 7.696630760824965,
+        "scale": 0.960584041771074,
+        "translate_x": -0.043538199200194715,
+        "translate_y": 0.02596680146515637,
+        "contrast": 0.9317130969918922,
+        "brightness": 14.908225372841066,
+        "gamma": 1.0461725064912362,
+        "noise": 4.629008244659154,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 1,
+        "speed": 0.8915272789567541
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_032.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 5.286138508217643,
+        "scale": 1.0295492106254374,
+        "translate_x": 0.04327372672099644,
+        "translate_y": -0.0019321945543868402,
+        "contrast": 0.8602023193021042,
+        "brightness": -23.369434803437933,
+        "gamma": 1.07777622073463,
+        "noise": 5.6616309042727755,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 0.9324136581375422
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_033.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -2.950466879204395,
+        "scale": 0.9696121412699027,
+        "translate_x": -0.009159834988258467,
+        "translate_y": 0.0283865472590384,
+        "contrast": 0.9882958977778111,
+        "brightness": -29.656270621637866,
+        "gamma": 1.05288417956827,
+        "noise": 1.716665373309292,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 2,
+        "speed": 0.951036317589607
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_034.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 6.231784272196503,
+        "scale": 1.0389292328831394,
+        "translate_x": 0.0355173745459548,
+        "translate_y": -0.010201970856537707,
+        "contrast": 1.208438377098736,
+        "brightness": -0.24299350163055067,
+        "gamma": 0.9991084212977057,
+        "noise": 5.545862799761782,
+        "blur_kernel": 3,
+        "trim_start": 2,
+        "trim_end": 0,
+        "speed": 1.0690411443290853
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_035.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 1.639252781283636,
+        "scale": 1.0515746047263819,
+        "translate_x": 0.004092695761017326,
+        "translate_y": -0.016090971460686537,
+        "contrast": 0.815230320872998,
+        "brightness": 10.298830173320745,
+        "gamma": 0.9303385081926708,
+        "noise": 3.6157297663835988,
+        "blur_kernel": 3,
+        "trim_start": 3,
+        "trim_end": 1,
+        "speed": 1.0593388501958263
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_036.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -7.322317394397928,
+        "scale": 1.0592059480090228,
+        "translate_x": -0.013269662072236593,
+        "translate_y": 0.04483355379957442,
+        "contrast": 0.9008043584329374,
+        "brightness": 30.721745868433864,
+        "gamma": 1.161245576297111,
+        "noise": 0.4502469899289556,
+        "blur_kernel": 3,
+        "trim_start": 3,
+        "trim_end": 2,
+        "speed": 1.0134023650607835
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_037.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -5.715528506199204,
+        "scale": 1.017211664531337,
+        "translate_x": 0.025318077276911988,
+        "translate_y": -0.04186809307813122,
+        "contrast": 0.8095826797473279,
+        "brightness": 17.824983904439385,
+        "gamma": 0.9518782503185734,
+        "noise": 2.297126410132666,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 1,
+        "speed": 1.0565561347974826
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_038.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": -0.8969713731903468,
+        "scale": 0.9323016686128638,
+        "translate_x": -0.03260744029543259,
+        "translate_y": -0.01197450462115509,
+        "contrast": 0.9183295941785479,
+        "brightness": -14.163854956812074,
+        "gamma": 1.1657872188153973,
+        "noise": 0.15548004518485925,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 3,
+        "speed": 1.0146137712941818
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_039.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 4.399431736503811,
+        "scale": 1.0326460497930923,
+        "translate_x": -0.025688661711865225,
+        "translate_y": 0.010068946448727828,
+        "contrast": 1.0853514820579493,
+        "brightness": 31.91224598464975,
+        "gamma": 0.8920642027568032,
+        "noise": 0.8143705063831634,
+        "blur_kernel": 0,
+        "trim_start": 0,
+        "trim_end": 3,
+        "speed": 0.9248906546358506
+      }
+    },
+    {
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_040.mp4",
+      "label": "Tudo bem",
+      "source": "archive/mov/tudo bem.mov",
+      "params": {
+        "angle": 4.9682114937221105,
+        "scale": 1.07480979781809,
+        "translate_x": 0.04379171936782374,
+        "translate_y": 0.015105581144007112,
+        "contrast": 1.0921978142006188,
+        "brightness": 3.199817439160995,
+        "gamma": 0.9245304218000129,
+        "noise": 1.7997400694204293,
+        "blur_kernel": 0,
+        "trim_start": 1,
+        "trim_end": 1,
+        "speed": 1.0863610597997007
+      }
+    }
+  ]
+}

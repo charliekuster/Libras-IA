@@ -16,9 +16,14 @@ archive/
     A/
     B/
     C/
+  mov/
+    oi.mov
+    tudo bem.mov
+    meu nome e.mov
 ```
 
 Cada pasta de letra pode ter imagens `.jpg`, `.jpeg`, `.png`, `.bmp` ou `.webp`.
+Os gestos dinamicos podem ser videos `.mov`, `.mp4`, `.avi`, `.mkv`, `.m4v` ou `.webm`.
 
 ## Treinar o modelo
 
@@ -43,6 +48,35 @@ modelo/libras_knn.xml
 modelo/labels.json
 ```
 
+## Treinar gestos dinamicos
+
+Como existe apenas 1 video por gesto, primeiro gere variacoes artificiais:
+
+```bash
+python gerar_aumentos_movimentos.py --variacoes 40
+```
+
+Isso cria:
+
+```text
+archive/mov_aug/
+```
+
+Depois treine o modelo temporal:
+
+```bash
+python treinar_modelo_movimentos.py
+```
+
+O treinamento gera:
+
+```text
+modelo/libras_movimentos_knn.xml
+modelo/movimentos_labels.json
+```
+
+Observacao: com apenas 1 video real por gesto, a acuracia de teste e artificial. Para melhorar de verdade, grave mais videos reais de cada gesto, com pessoas, distancias e iluminacoes diferentes.
+
 ## Rodar a webcam
 
 ```bash
@@ -59,13 +93,20 @@ Controles:
 
 - 1 mao detectada: o modelo preve a letra e adiciona essa letra ao historico.
 - 0 maos detectadas: adiciona um espaco apenas se a frase ainda nao terminar com espaco.
-- 2 maos detectadas: funciona como Backspace e apaga o ultimo caractere.
+- Movimento dinamico confiante: adiciona o gesto reconhecido, como `Oi`, `Tudo bem` ou `Meu nome e`.
+- 2 maos paradas: funciona como Backspace e apaga o ultimo caractere.
 - Todas as acoes respeitam o cooldown configurado com `--cooldown`, por padrao `2.0` segundos.
 
 Exemplo:
 
 ```bash
 python tradutor_libras_tempo_real.py --cooldown 1.5
+```
+
+Se quiser rodar apenas o alfabeto estatico:
+
+```bash
+python tradutor_libras_tempo_real.py --desativar-movimentos
 ```
 
 ## Observacao sobre letras

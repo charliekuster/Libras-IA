@@ -1,0 +1,1130 @@
+{
+  "labels": [
+    "Meu nome \u00e9",
+    "Oi",
+    "Tudo bem"
+  ],
+  "label_to_id": {
+    "Meu nome \u00e9": 0,
+    "Oi": 1,
+    "Tudo bem": 2
+  },
+  "feature_size": 7680,
+  "frame_size": 128,
+  "sequence_length": 30,
+  "k": 5,
+  "accuracy": 1.0,
+  "movement_threshold": 0.008,
+  "created_at": "2026-06-28T08:40:20",
+  "mov_dir": "archive/mov",
+  "aug_dir": "archive/mov_aug",
+  "stats": [
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007834777235984802,
+      "status": "ok",
+      "path": "archive/mov/meu nome e.mov",
+      "label": "Meu nome \u00e9",
+      "origin": "original"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011439872905611992,
+      "status": "ok",
+      "path": "archive/mov/oi.mov",
+      "label": "Oi",
+      "origin": "original"
+    },
+    {
+      "frames": 39,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01369974110275507,
+      "status": "ok",
+      "path": "archive/mov/tudo bem.mov",
+      "label": "Tudo bem",
+      "origin": "original"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.0092585114762187,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_001.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 26,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008147439919412136,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_002.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 26,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008179719559848309,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_003.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 28,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009278553538024426,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_004.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009943021461367607,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_005.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 22,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008010136894881725,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_006.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 29,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008571322076022625,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_007.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 28,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007983917370438576,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_008.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007343641482293606,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_009.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 28,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009976637549698353,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_010.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 22,
+      "presence_ratio": 1.0,
+      "motion_score": 0.016049755737185478,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_011.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008620386011898518,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_012.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 24,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008053325116634369,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_013.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009302488528192043,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_014.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 29,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009836205281317234,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_015.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 22,
+      "presence_ratio": 1.0,
+      "motion_score": 0.010818308219313622,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_016.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011057116091251373,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_017.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 28,
+      "presence_ratio": 1.0,
+      "motion_score": 0.010007604025304317,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_018.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008548079058527946,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_019.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009562180377542973,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_020.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009469389915466309,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_021.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008980834856629372,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_022.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 26,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01062586810439825,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_023.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 29,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012466738000512123,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_024.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 26,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008091805502772331,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_025.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 0.6,
+      "motion_score": 0.014268582686781883,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_026.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 24,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007967312820255756,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_027.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008810043334960938,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_028.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009591832756996155,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_029.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 24,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007209382951259613,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_030.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 29,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007109933532774448,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_031.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 24,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008990165777504444,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_032.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 29,
+      "presence_ratio": 1.0,
+      "motion_score": 0.00902372132986784,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_033.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01025526225566864,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_034.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012497760355472565,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_035.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 0.9629629629629629,
+      "motion_score": 0.01092918124049902,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_036.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007983208633959293,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_037.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.007219383027404547,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_038.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 23,
+      "presence_ratio": 1.0,
+      "motion_score": 0.010877692140638828,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_039.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 25,
+      "presence_ratio": 1.0,
+      "motion_score": 0.008731191046535969,
+      "status": "ok",
+      "path": "archive/mov_aug/meu_nome_e/meu_nome_e_aug_040.mp4",
+      "label": "Meu nome \u00e9",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012000384740531445,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_001.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.015392930246889591,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_002.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009385725483298302,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_003.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011617551557719707,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_004.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011992557905614376,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_005.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01326699648052454,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_006.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011790446005761623,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_007.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 28,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012412426061928272,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_008.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.03664342314004898,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_009.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013734537176787853,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_010.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01219205278903246,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_011.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013827440328896046,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_012.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012988689355552197,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_013.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 33,
+      "presence_ratio": 1.0,
+      "motion_score": 0.010450056754052639,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_014.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.017975296825170517,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_015.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011190558783710003,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_016.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012561664916574955,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_017.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 29,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012942387722432613,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_018.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011964602395892143,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_019.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012815777212381363,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_020.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011787577532231808,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_021.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 26,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013181974180042744,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_022.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 27,
+      "presence_ratio": 1.0,
+      "motion_score": 0.042828477919101715,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_023.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012354975566267967,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_024.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.010767055675387383,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_025.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 36,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01030596811324358,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_026.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.010194691829383373,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_027.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 26,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01356909703463316,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_028.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.009714384563267231,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_029.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.017253004014492035,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_030.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01207854226231575,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_031.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.015611249022185802,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_032.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 33,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01097380742430687,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_033.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013821838423609734,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_034.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01260791439563036,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_035.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011872757226228714,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_036.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.03525582700967789,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_037.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.011424534022808075,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_038.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 0.9714285714285714,
+      "motion_score": 0.01850716397166252,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_039.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013373641297221184,
+      "status": "ok",
+      "path": "archive/mov_aug/oi/oi_aug_040.mp4",
+      "label": "Oi",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01611422747373581,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_001.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.015668004751205444,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_002.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 30,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014833996072411537,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_003.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 40,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012772983871400356,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_004.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.015202839858829975,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_005.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013786835595965385,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_006.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 40,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012692950665950775,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_007.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014955278486013412,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_008.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013881457969546318,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_009.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 39,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013357683084905148,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_010.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.016074882820248604,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_011.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.016458749771118164,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_012.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014328221790492535,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_013.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 41,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012533958069980145,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_014.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01700829155743122,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_015.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 40,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013606210239231586,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_016.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 32,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01663949154317379,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_017.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 40,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014132734388113022,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_018.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 38,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01335223950445652,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_019.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01537903118878603,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_020.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 36,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014573534950613976,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_021.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013868316076695919,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_022.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01408881600946188,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_023.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 31,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01571202650666237,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_024.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 41,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012236292473971844,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_025.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 37,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01543382741510868,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_026.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 33,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014872248284518719,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_027.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 33,
+      "presence_ratio": 1.0,
+      "motion_score": 0.017001433297991753,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_028.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 39,
+      "presence_ratio": 1.0,
+      "motion_score": 0.01357821561396122,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_029.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 33,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014985288493335247,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_030.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 40,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012070161290466785,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_031.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 40,
+      "presence_ratio": 1.0,
+      "motion_score": 0.015507803298532963,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_032.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 39,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013038605451583862,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_033.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 35,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013867208734154701,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_034.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 33,
+      "presence_ratio": 1.0,
+      "motion_score": 0.015852272510528564,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_035.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014180690981447697,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_036.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 36,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013510370627045631,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_037.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.014420843683183193,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_038.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 39,
+      "presence_ratio": 1.0,
+      "motion_score": 0.013703919015824795,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_039.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    },
+    {
+      "frames": 34,
+      "presence_ratio": 1.0,
+      "motion_score": 0.012915205210447311,
+      "status": "ok",
+      "path": "archive/mov_aug/tudo_bem/tudo_bem_aug_040.mp4",
+      "label": "Tudo bem",
+      "origin": "aumentado"
+    }
+  ]
+}
