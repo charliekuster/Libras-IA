@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101418" />
+    <title>Libras IA</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="camera-stage" aria-label="Tradutor Libras IA">
+        <video id="camera" class="camera-video" playsinline muted autoplay></video>
+        <canvas id="overlay" class="camera-overlay"></canvas>
+
+        <header class="top-bar">
+          <div class="brand">
+            <span class="brand-mark">LI</span>
+            <span>Libras IA</span>
+          </div>
+          <div class="status-pill" id="status">Pronto</div>
+        </header>
+
+        <div class="readout">
+          <div>
+            <span class="label">Letra</span>
+            <strong id="letter">-</strong>
+          </div>
+          <div>
+            <span class="label">Gesto</span>
+            <strong id="gesture">-</strong>
+          </div>
+          <div>
+            <span class="label">Maos</span>
+            <strong id="hands">0</strong>
+          </div>
+        </div>
+
+        <section class="phrase-panel">
+          <div class="phrase-label">Frase</div>
+          <output id="history" class="phrase-text">_</output>
+          <div class="actions">
+            <button id="startButton" class="primary-button" type="button">Iniciar camera</button>
+            <button id="deleteButton" class="icon-button" type="button" aria-label="Apagar ultimo caractere">⌫</button>
+            <button id="clearButton" class="icon-button" type="button" aria-label="Limpar frase">×</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
