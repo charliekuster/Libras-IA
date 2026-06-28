@@ -107,6 +107,15 @@ function normalizeLandmarks(landmarks) {
   return features;
 }
 
+function mirrorLandmarksForModel(handLandmarksList) {
+  return (handLandmarksList || []).map((hand) =>
+    hand.map((point) => ({
+      ...point,
+      x: 1 - point.x,
+    })),
+  );
+}
+
 function dynamicFrameFeatures(handLandmarksList) {
   const hands = [...(handLandmarksList || [])]
     .sort((a, b) => a[0].x - b[0].x)
@@ -331,17 +340,18 @@ function updateReadout(handCount, letterResult, gestureResult) {
 
 function processRecognition(landmarks) {
   const handCount = landmarks.length;
+  const modelLandmarks = mirrorLandmarksForModel(landmarks);
   let letterResult = null;
   let gestureResult = null;
   let movingEnough = false;
 
-  state.dynamicBuffer.push(dynamicFrameFeatures(landmarks));
+  state.dynamicBuffer.push(dynamicFrameFeatures(modelLandmarks));
   if (state.dynamicBuffer.length > movementModel.sequenceLength) {
     state.dynamicBuffer.shift();
   }
 
   if (handCount === 1) {
-    letterResult = predictKnn(letterModel, normalizeLandmarks(landmarks[0]), letterModel.k);
+    letterResult = predictKnn(letterModel, normalizeLandmarks(modelLandmarks[0]), letterModel.k);
   }
 
   if (movementModel && state.dynamicBuffer.length === movementModel.sequenceLength) {
