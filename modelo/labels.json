@@ -1,0 +1,269 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "I",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "Y"
+  ],
+  "label_to_id": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3,
+    "E": 4,
+    "F": 5,
+    "G": 6,
+    "I": 7,
+    "L": 8,
+    "M": 9,
+    "N": 10,
+    "O": 11,
+    "P": 12,
+    "Q": 13,
+    "R": 14,
+    "S": 15,
+    "T": 16,
+    "U": 17,
+    "V": 18,
+    "W": 19,
+    "Y": 20
+  },
+  "feature_size": 63,
+  "k": 5,
+  "accuracy": 0.9979133226324237,
+  "created_at": "2026-06-28T03:25:52",
+  "train_dir": "archive/train",
+  "test_dir": "archive/test",
+  "max_por_classe": 300,
+  "train_stats": {
+    "A": {
+      "ok": 572,
+      "sem_mao": 28,
+      "lidas": 300
+    },
+    "B": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "C": {
+      "ok": 553,
+      "sem_mao": 47,
+      "lidas": 300
+    },
+    "D": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "E": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "F": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "G": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "I": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "L": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "M": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "N": {
+      "ok": 596,
+      "sem_mao": 4,
+      "lidas": 300
+    },
+    "O": {
+      "ok": 547,
+      "sem_mao": 53,
+      "lidas": 300
+    },
+    "P": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "Q": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "R": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "S": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "T": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "U": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "V": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "W": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "Y": {
+      "ok": 600,
+      "sem_mao": 0,
+      "lidas": 300
+    }
+  },
+  "test_stats": {
+    "A": {
+      "ok": 281,
+      "sem_mao": 19,
+      "lidas": 300
+    },
+    "B": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "C": {
+      "ok": 273,
+      "sem_mao": 27,
+      "lidas": 300
+    },
+    "D": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "E": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "F": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "G": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "I": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "L": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "M": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "N": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "O": {
+      "ok": 276,
+      "sem_mao": 24,
+      "lidas": 300
+    },
+    "P": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "Q": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "R": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "S": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "T": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "U": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "V": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "W": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    },
+    "Y": {
+      "ok": 300,
+      "sem_mao": 0,
+      "lidas": 300
+    }
+  }
+}
