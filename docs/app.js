@@ -15,6 +15,11 @@ const MODEL_URLS = {
 const FEATURE_SIZE = 63;
 const MAX_DYNAMIC_HANDS = 2;
 const DYNAMIC_FRAME_SIZE = FEATURE_SIZE * MAX_DYNAMIC_HANDS + MAX_DYNAMIC_HANDS;
+const LETTER_STABLE_FRAMES = 6;
+const GESTURE_STABLE_FRAMES = 8;
+const LETTER_MIN_CONFIDENCE = 0.8;
+const GESTURE_MIN_CONFIDENCE = 1.0;
+const MIN_MOVEMENT_THRESHOLD = 0.018;
 
 const elements = {
   video: document.getElementById("camera"),
@@ -36,9 +41,14 @@ const state = {
   lastActionAt: 0,
   cooldownMs: 2000,
   dynamicBuffer: [],
-  movementThreshold: 0.015,
-  dynamicThreshold: 0.75,
-  minDynamicPresence: 0.45,
+  mirroredDynamicBuffer: [],
+  letterCandidate: "",
+  letterCandidateCount: 0,
+  gestureCandidate: "",
+  gestureCandidateCount: 0,
+  movementThreshold: MIN_MOVEMENT_THRESHOLD,
+  dynamicThreshold: GESTURE_MIN_CONFIDENCE,
+  minDynamicPresence: 0.6,
 };
 
 let ctx;
@@ -80,6 +90,32 @@ function applyAction(action, value = "") {
   }
 
   return false;
+}
+
+function clearCandidates() {
+  state.letterCandidate = "";
+  state.letterCandidateCount = 0;
+  state.gestureCandidate = "";
+  state.gestureCandidateCount = 0;
+}
+
+function trackCandidate(kind, label) {
+  const labelKey = `${kind}Candidate`;
+  const countKey = `${kind}CandidateCount`;
+  if (!label) {
+    state[labelKey] = "";
+    state[countKey] = 0;
+    return 0;
+  }
+
+  if (state[labelKey] === label) {
+    state[countKey] += 1;
+  } else {
+    state[labelKey] = label;
+    state[countKey] = 1;
+  }
+
+  return state[countKey];
 }
 
 function normalizeLandmarks(landmarks) {
@@ -306,6 +342,23 @@ function predictKnn(model, features, kOverride) {
   };
 }
 
+function isReliablePrediction(model, result, minConfidence) {
+  if (!result?.label || result.confidence < minConfidence) return false;
+  const threshold = model.distanceThresholds?.[result.label];
+  if (threshold && result.distance > threshold) return false;
+  return true;
+}
+
+function chooseBestPrediction(model, results, minConfidence) {
+  const reliable = results.filter((result) => isReliablePrediction(model, result, minConfidence));
+  if (!reliable.length) return null;
+  reliable.sort((a, b) => {
+    if (b.confidence !== a.confidence) return b.confidence - a.confidence;
+    return a.distance - b.distance;
+  });
+  return reliable[0];
+}
+
 function resizeCanvas() {
   const width = elements.video.videoWidth || elements.video.clientWidth;
   const height = elements.video.videoHeight || elements.video.clientHeight;
@@ -340,30 +393,54 @@ function updateReadout(handCount, letterResult, gestureResult) {
 
 function processRecognition(landmarks) {
   const handCount = landmarks.length;
-  const modelLandmarks = mirrorLandmarksForModel(landmarks);
+  const mirroredLandmarks = mirrorLandmarksForModel(landmarks);
   let letterResult = null;
   let gestureResult = null;
   let movingEnough = false;
 
-  state.dynamicBuffer.push(dynamicFrameFeatures(modelLandmarks));
+  state.dynamicBuffer.push(dynamicFrameFeatures(landmarks));
+  state.mirroredDynamicBuffer.push(dynamicFrameFeatures(mirroredLandmarks));
   if (state.dynamicBuffer.length > movementModel.sequenceLength) {
     state.dynamicBuffer.shift();
   }
+  if (state.mirroredDynamicBuffer.length > movementModel.sequenceLength) {
+    state.mirroredDynamicBuffer.shift();
+  }
 
   if (handCount === 1) {
-    letterResult = predictKnn(letterModel, normalizeLandmarks(modelLandmarks[0]), letterModel.k);
+    letterResult = chooseBestPrediction(
+      letterModel,
+      [
+        predictKnn(letterModel, normalizeLandmarks(landmarks[0]), letterModel.k),
+        predictKnn(letterModel, normalizeLandmarks(mirroredLandmarks[0]), letterModel.k),
+      ],
+      LETTER_MIN_CONFIDENCE,
+    );
   }
 
   if (movementModel && state.dynamicBuffer.length === movementModel.sequenceLength) {
-    const movement = motionScore(state.dynamicBuffer);
-    const presence = presenceRatio(state.dynamicBuffer);
+    const movement = Math.max(
+      motionScore(state.dynamicBuffer),
+      motionScore(state.mirroredDynamicBuffer),
+    );
+    const presence = Math.max(
+      presenceRatio(state.dynamicBuffer),
+      presenceRatio(state.mirroredDynamicBuffer),
+    );
     movingEnough = movement >= state.movementThreshold && presence >= state.minDynamicPresence;
 
     if (movingEnough) {
-      gestureResult = predictKnn(
+      gestureResult = chooseBestPrediction(
         movementModel,
-        sequenceFeatureFromFrames(state.dynamicBuffer),
-        movementModel.k,
+        [
+          predictKnn(movementModel, sequenceFeatureFromFrames(state.dynamicBuffer), movementModel.k),
+          predictKnn(
+            movementModel,
+            sequenceFeatureFromFrames(state.mirroredDynamicBuffer),
+            movementModel.k,
+          ),
+        ],
+        GESTURE_MIN_CONFIDENCE,
       );
     }
   }
@@ -374,27 +451,41 @@ function processRecognition(landmarks) {
   if (now - state.lastActionAt < state.cooldownMs) return;
 
   if (gestureResult?.label && gestureResult.confidence >= state.dynamicThreshold && movingEnough) {
-    applyAction("gesture", gestureResult.label);
-    state.dynamicBuffer = [];
-    state.lastActionAt = now;
+    const stableCount = trackCandidate("gesture", gestureResult.label);
+    if (stableCount >= GESTURE_STABLE_FRAMES) {
+      applyAction("gesture", gestureResult.label);
+      state.dynamicBuffer = [];
+      state.mirroredDynamicBuffer = [];
+      clearCandidates();
+      state.lastActionAt = now;
+    }
     return;
   }
 
   if (handCount === 1 && letterResult?.label && !movingEnough) {
-    applyAction("letter", letterResult.label);
-    state.lastActionAt = now;
+    const stableCount = trackCandidate("letter", letterResult.label);
+    if (stableCount >= LETTER_STABLE_FRAMES) {
+      applyAction("letter", letterResult.label);
+      clearCandidates();
+      state.lastActionAt = now;
+    }
     return;
   }
 
   if (handCount === 0) {
+    clearCandidates();
     if (applyAction("space")) state.lastActionAt = now;
     return;
   }
 
   if (handCount >= 2 && !movingEnough) {
+    clearCandidates();
     applyAction("backspace");
     state.lastActionAt = now;
   }
+
+  trackCandidate("letter", "");
+  trackCandidate("gesture", "");
 }
 
 async function loop() {
@@ -426,7 +517,10 @@ async function loadEverything() {
 
   letterModel = prepareModel(letters);
   movementModel = prepareModel(movements);
-  state.movementThreshold = movementModel.movementThreshold || state.movementThreshold;
+  state.movementThreshold = Math.max(
+    movementModel.movementThreshold || 0,
+    MIN_MOVEMENT_THRESHOLD,
+  );
 
   handLandmarker = await createHandLandmarker(vision);
 
@@ -501,11 +595,14 @@ elements.start.addEventListener("click", async () => {
 elements.clear.addEventListener("click", () => {
   setHistory("");
   state.dynamicBuffer = [];
+  state.mirroredDynamicBuffer = [];
+  clearCandidates();
   state.lastActionAt = performance.now();
 });
 
 elements.del.addEventListener("click", () => {
   applyAction("backspace");
+  clearCandidates();
   state.lastActionAt = performance.now();
 });
 
