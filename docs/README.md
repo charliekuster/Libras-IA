@@ -1,6 +1,6 @@
 # Libras IA Web
 
-Versao mobile em site estatico para GitHub Pages.
+Versao mobile em site estatico para GitHub Pages, focada no alfabeto estatico em Libras.
 
 ## Publicar no GitHub Pages
 
@@ -22,5 +22,5 @@ https://charliekuster.github.io/Libras-IA/
 
 - `index.html`: tela do app.
 - `styles.css`: layout mobile.
-- `app.js`: camera, MediaPipe Hands e KNN no navegador.
-- `modelos/`: modelos exportados para a web.
+- `app.js`: camera, MediaPipe Hands e KNN de letras no navegador.
+- `modelos/`: modelo de maos do MediaPipe e modelo KNN das letras.

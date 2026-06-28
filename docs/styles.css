@@ -130,7 +130,7 @@ button {
   min-height: 74px;
   border-radius: 8px;
   display: grid;
-  grid-template-columns: 1fr 1.4fr 0.7fr;
+  grid-template-columns: 1fr 0.7fr;
   gap: 1px;
   overflow: hidden;
 }
@@ -165,10 +165,6 @@ button {
 
 #letter {
   color: var(--green);
-}
-
-#gesture {
-  color: var(--blue);
 }
 
 #hands {

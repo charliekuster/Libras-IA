@@ -9,17 +9,11 @@ const MEDIAPIPE_WASM_URL = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision
 const MODEL_URLS = {
   hand: "./modelos/hand_landmarker.task",
   letters: "./modelos/letras_knn.json",
-  movements: "./modelos/movimentos_knn.json",
 };
 
 const FEATURE_SIZE = 63;
-const MAX_DYNAMIC_HANDS = 2;
-const DYNAMIC_FRAME_SIZE = FEATURE_SIZE * MAX_DYNAMIC_HANDS + MAX_DYNAMIC_HANDS;
 const LETTER_STABLE_FRAMES = 6;
-const GESTURE_STABLE_FRAMES = 8;
 const LETTER_MIN_CONFIDENCE = 0.8;
-const GESTURE_MIN_CONFIDENCE = 1.0;
-const MIN_MOVEMENT_THRESHOLD = 0.018;
 
 const elements = {
   video: document.getElementById("camera"),
@@ -29,7 +23,6 @@ const elements = {
   del: document.getElementById("deleteButton"),
   status: document.getElementById("status"),
   letter: document.getElementById("letter"),
-  gesture: document.getElementById("gesture"),
   hands: document.getElementById("hands"),
   history: document.getElementById("history"),
 };
@@ -40,22 +33,14 @@ const state = {
   text: "",
   lastActionAt: 0,
   cooldownMs: 2000,
-  dynamicBuffer: [],
-  mirroredDynamicBuffer: [],
   letterCandidate: "",
   letterCandidateCount: 0,
-  gestureCandidate: "",
-  gestureCandidateCount: 0,
-  movementThreshold: MIN_MOVEMENT_THRESHOLD,
-  dynamicThreshold: GESTURE_MIN_CONFIDENCE,
-  minDynamicPresence: 0.6,
 };
 
 let ctx;
 let drawingUtils;
 let handLandmarker;
 let letterModel;
-let movementModel;
 
 function setStatus(value) {
   elements.status.textContent = value;
@@ -69,12 +54,6 @@ function setHistory(value) {
 function applyAction(action, value = "") {
   if (action === "letter" && value) {
     setHistory(state.text + value);
-    return true;
-  }
-
-  if (action === "gesture" && value) {
-    const base = state.text.trimEnd();
-    setHistory(`${base ? `${base} ` : ""}${value} `);
     return true;
   }
 
@@ -95,8 +74,6 @@ function applyAction(action, value = "") {
 function clearCandidates() {
   state.letterCandidate = "";
   state.letterCandidateCount = 0;
-  state.gestureCandidate = "";
-  state.gestureCandidateCount = 0;
 }
 
 function trackCandidate(kind, label) {
@@ -150,101 +127,6 @@ function mirrorLandmarksForModel(handLandmarksList) {
       x: 1 - point.x,
     })),
   );
-}
-
-function dynamicFrameFeatures(handLandmarksList) {
-  const hands = [...(handLandmarksList || [])]
-    .sort((a, b) => a[0].x - b[0].x)
-    .slice(0, MAX_DYNAMIC_HANDS);
-  const output = new Float32Array(DYNAMIC_FRAME_SIZE);
-  const allXY = [];
-
-  hands.forEach((hand, handIndex) => {
-    for (const point of hand) {
-      allXY.push([point.x, point.y]);
-    }
-    output[FEATURE_SIZE * MAX_DYNAMIC_HANDS + handIndex] = 1;
-  });
-
-  let centerX = 0;
-  let centerY = 0;
-  let scale = 1;
-  if (allXY.length) {
-    for (const point of allXY) {
-      centerX += point[0];
-      centerY += point[1];
-    }
-    centerX /= allXY.length;
-    centerY /= allXY.length;
-
-    scale = 0;
-    for (const point of allXY) {
-      scale = Math.max(scale, Math.hypot(point[0] - centerX, point[1] - centerY));
-    }
-    if (scale < 1e-6) scale = 1;
-  }
-
-  hands.forEach((hand, handIndex) => {
-    let offset = handIndex * FEATURE_SIZE;
-    for (const point of hand) {
-      output[offset++] = (point.x - centerX) / scale;
-      output[offset++] = (point.y - centerY) / scale;
-      output[offset++] = (point.z || 0) / scale;
-    }
-  });
-
-  return output;
-}
-
-function presenceRatio(frames) {
-  if (!frames.length) return 0;
-  let present = 0;
-  for (const frame of frames) {
-    const p1 = frame[FEATURE_SIZE * MAX_DYNAMIC_HANDS];
-    const p2 = frame[FEATURE_SIZE * MAX_DYNAMIC_HANDS + 1];
-    if (p1 + p2 > 0) present += 1;
-  }
-  return present / frames.length;
-}
-
-function motionScore(frames) {
-  if (frames.length < 2) return 0;
-  let total = 0;
-  let count = 0;
-  const coordLength = FEATURE_SIZE * MAX_DYNAMIC_HANDS;
-
-  for (let frameIndex = 1; frameIndex < frames.length; frameIndex += 1) {
-    const previous = frames[frameIndex - 1];
-    const current = frames[frameIndex];
-    const previousPresent = previous[coordLength] + previous[coordLength + 1] > 0;
-    const currentPresent = current[coordLength] + current[coordLength + 1] > 0;
-    if (!previousPresent || !currentPresent) continue;
-
-    for (let index = 0; index < coordLength; index += 1) {
-      total += Math.abs(current[index] - previous[index]);
-      count += 1;
-    }
-  }
-
-  return count ? total / count : 0;
-}
-
-function sequenceFeatureFromFrames(frames) {
-  const sequenceLength = frames.length;
-  const output = new Float32Array(sequenceLength * DYNAMIC_FRAME_SIZE * 2);
-
-  for (let frameIndex = 0; frameIndex < sequenceLength; frameIndex += 1) {
-    const frame = frames[frameIndex];
-    const previous = frameIndex > 0 ? frames[frameIndex - 1] : null;
-    const base = frameIndex * DYNAMIC_FRAME_SIZE * 2;
-
-    for (let index = 0; index < DYNAMIC_FRAME_SIZE; index += 1) {
-      output[base + index] = frame[index];
-      output[base + DYNAMIC_FRAME_SIZE + index] = previous ? frame[index] - previous[index] : 0;
-    }
-  }
-
-  return output;
 }
 
 function prepareModel(model) {
@@ -385,27 +267,15 @@ function drawHands(landmarks) {
   }
 }
 
-function updateReadout(handCount, letterResult, gestureResult) {
+function updateReadout(handCount, letterResult) {
   elements.hands.textContent = String(handCount);
   elements.letter.textContent = letterResult?.label || "-";
-  elements.gesture.textContent = gestureResult?.label || "-";
 }
 
 function processRecognition(landmarks) {
   const handCount = landmarks.length;
   const mirroredLandmarks = mirrorLandmarksForModel(landmarks);
   let letterResult = null;
-  let gestureResult = null;
-  let movingEnough = false;
-
-  state.dynamicBuffer.push(dynamicFrameFeatures(landmarks));
-  state.mirroredDynamicBuffer.push(dynamicFrameFeatures(mirroredLandmarks));
-  if (state.dynamicBuffer.length > movementModel.sequenceLength) {
-    state.dynamicBuffer.shift();
-  }
-  if (state.mirroredDynamicBuffer.length > movementModel.sequenceLength) {
-    state.mirroredDynamicBuffer.shift();
-  }
 
   if (handCount === 1) {
     letterResult = chooseBestPrediction(
@@ -418,51 +288,12 @@ function processRecognition(landmarks) {
     );
   }
 
-  if (movementModel && state.dynamicBuffer.length === movementModel.sequenceLength) {
-    const movement = Math.max(
-      motionScore(state.dynamicBuffer),
-      motionScore(state.mirroredDynamicBuffer),
-    );
-    const presence = Math.max(
-      presenceRatio(state.dynamicBuffer),
-      presenceRatio(state.mirroredDynamicBuffer),
-    );
-    movingEnough = movement >= state.movementThreshold && presence >= state.minDynamicPresence;
-
-    if (movingEnough) {
-      gestureResult = chooseBestPrediction(
-        movementModel,
-        [
-          predictKnn(movementModel, sequenceFeatureFromFrames(state.dynamicBuffer), movementModel.k),
-          predictKnn(
-            movementModel,
-            sequenceFeatureFromFrames(state.mirroredDynamicBuffer),
-            movementModel.k,
-          ),
-        ],
-        GESTURE_MIN_CONFIDENCE,
-      );
-    }
-  }
-
-  updateReadout(handCount, letterResult, gestureResult);
+  updateReadout(handCount, letterResult);
 
   const now = performance.now();
   if (now - state.lastActionAt < state.cooldownMs) return;
 
-  if (gestureResult?.label && gestureResult.confidence >= state.dynamicThreshold && movingEnough) {
-    const stableCount = trackCandidate("gesture", gestureResult.label);
-    if (stableCount >= GESTURE_STABLE_FRAMES) {
-      applyAction("gesture", gestureResult.label);
-      state.dynamicBuffer = [];
-      state.mirroredDynamicBuffer = [];
-      clearCandidates();
-      state.lastActionAt = now;
-    }
-    return;
-  }
-
-  if (handCount === 1 && letterResult?.label && !movingEnough) {
+  if (handCount === 1 && letterResult?.label) {
     const stableCount = trackCandidate("letter", letterResult.label);
     if (stableCount >= LETTER_STABLE_FRAMES) {
       applyAction("letter", letterResult.label);
@@ -478,14 +309,13 @@ function processRecognition(landmarks) {
     return;
   }
 
-  if (handCount >= 2 && !movingEnough) {
+  if (handCount >= 2) {
     clearCandidates();
     applyAction("backspace");
     state.lastActionAt = now;
   }
 
   trackCandidate("letter", "");
-  trackCandidate("gesture", "");
 }
 
 async function loop() {
@@ -510,17 +340,8 @@ async function loadEverything() {
     MEDIAPIPE_WASM_URL,
   );
 
-  const [letters, movements] = await Promise.all([
-    loadJson(MODEL_URLS.letters),
-    loadJson(MODEL_URLS.movements),
-  ]);
-
+  const letters = await loadJson(MODEL_URLS.letters);
   letterModel = prepareModel(letters);
-  movementModel = prepareModel(movements);
-  state.movementThreshold = Math.max(
-    movementModel.movementThreshold || 0,
-    MIN_MOVEMENT_THRESHOLD,
-  );
 
   handLandmarker = await createHandLandmarker(vision);
 
@@ -594,8 +415,6 @@ elements.start.addEventListener("click", async () => {
 
 elements.clear.addEventListener("click", () => {
   setHistory("");
-  state.dynamicBuffer = [];
-  state.mirroredDynamicBuffer = [];
   clearCandidates();
   state.lastActionAt = performance.now();
 });
